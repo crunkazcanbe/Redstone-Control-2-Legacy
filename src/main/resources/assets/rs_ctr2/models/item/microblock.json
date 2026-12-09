@@ -1,0 +1,7 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"particle": "rs_ctr2:block/grid"
+	},
+	"loader": "rs_ctr2:te"
+}

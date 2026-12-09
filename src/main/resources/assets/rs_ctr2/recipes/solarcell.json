@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"LRL",
+		"QQQ",
+		"---"
+	],
+	"key": {
+		"-": {
+			"item": "rs_ctr2:power_cable"
+		},
+		"L": {
+			"item": "minecraft:dye",
+			"data": 4
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		},
+		"Q": {
+			"item": "minecraft:quartz"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:solarcell",
+		"count": 4
+	}
+}

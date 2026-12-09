@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"XX"
+	],
+	"key": {
+		"X": {
+			"item": "rs_ctr2:led"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:led_array"
+	}
+}

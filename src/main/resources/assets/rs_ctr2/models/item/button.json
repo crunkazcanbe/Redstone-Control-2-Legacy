@@ -1,0 +1,15 @@
+{
+	"parent": "rs_ctr2:part/grid_part",
+	"textures": {
+		"particle": "rs_ctr2:part/button",
+		"port": "rs_ctr2:part/data_out"
+	},
+	"loader": "rs_ctr2:rcp",
+	"code": [
+		"Loc M = (LOAD:'rs_ctr2:part/switch')();",
+		"ARG.orient('ZYx', 2, 2, 2);",
+		"M.base(ARG);",
+		"ARG.color(1, 0, 0, 1);",
+		"M.button(ARG);"
+	]
+}

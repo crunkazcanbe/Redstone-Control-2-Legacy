@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "cable",
+	"pattern": [
+		"PRP",
+		"RIR",
+		"PRP"
+	],
+	"key": {
+		"P": {
+			"item": "minecraft:paper"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		},
+		"I": {
+			"item": "minecraft:iron_nugget"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:data_cable",
+		"count": 16
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"parent": "block/cube",
+	"loader": "rs_ctr2:rcp",
+	"textures": {
+		"particle": "minecraft:blocks/obsidian"
+	},
+	"code": [
+		"Loc Q = [4,4,4, 12,12,20]#, T = [0,0, 16,8]#;",
+		"for(F:['-vU', '+VU', 'v+U', 'V-U'])",
+		"\tARG.rect(Q, T, F);",
+		"ARG.rect(Q, [0,8, 8,16]#, 'Uv-');"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"parent": "rs_ctr2:part/grid_part",
+	"display": {
+		"gui": {
+			"rotation": [
+				0,
+				270,
+				-15
+			],
+			"translation": [
+				-6,
+				3.41181,
+				0
+			],
+			"scale": [
+				1.5,
+				1.5,
+				1.5
+			]
+		}
+	},
+	"textures": {
+		"particle": "#main"
+	},
+	"loader": "rs_ctr2:rcp",
+	"code": [
+		"Loc Q = [0,0,0, 4,8,8]#, T = [0,0, 16,16]#;",
+		"for(F:['-vUW', '+vUE']) ARG.rect(Q, T, F);",
+		"ARG.rect(Q, T, 'v+UT', 'portsU');",
+		"ARG.rect(Q, T, 'v-UB', 'portsD');",
+		"ARG.rect(Q, T, 'vU+S', 'portsB');",
+		"ARG.rect(Q, T, 'vU-N', 'portsF');"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"parent": "rs_ctr2:part/grid_part",
+	"textures": {
+		"particle": "rs_ctr2:part/7segments"
+	},
+	"loader": "rs_ctr2:rcp",
+	"code": "(LOAD:'rs_ctr2:part/switch')().digit(ARG, 0);"
+}

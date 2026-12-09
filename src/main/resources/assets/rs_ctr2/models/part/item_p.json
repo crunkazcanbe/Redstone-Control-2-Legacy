@@ -1,0 +1,6 @@
+{
+	"parent": "rs_ctr2:part/port",
+	"textures": {
+		"particle": "rs_ctr2:part/item_p"
+	}
+}

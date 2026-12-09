@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "io",
+	"pattern": [
+		" ##",
+		"C--",
+		" ##"
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"-": {
+			"item": "rs_ctr2:data_cable"
+		},
+		"C": {
+			"item": "minecraft:comparator"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:comp_in",
+		"count": 4
+	}
+}

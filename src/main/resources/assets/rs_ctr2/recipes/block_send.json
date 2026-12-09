@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "wireless",
+	"pattern": [
+		"-E-",
+		"#N#"
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"-": {
+			"item": "rs_ctr2:block_cable"
+		},
+		"E": {
+			"item": "minecraft:ender_pearl"
+		},
+		"N": {
+			"item": "minecraft:diamond"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:block_send"
+	}
+}

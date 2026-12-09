@@ -1,0 +1,11 @@
+{
+	"parent": "block/block",
+	"loader": "rs_ctr2:rcp",
+	"code": [
+		"Loc Q = [6,6,4, 10,10,12]#, T = [4,6, 12,10]#;",
+		"for(F:['-vu', '+vu', 'v+u', 'v-u'])",
+		"\tARG.rect(Q, T, F);",
+		"ARG.rect(Q, [6,6, 10,10]#, 'uv+');",
+		"ARG.rect(Q, [6,6, 10,10]#, 'uv-');"
+	]
+}

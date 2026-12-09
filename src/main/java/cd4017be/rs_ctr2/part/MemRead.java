@@ -1,0 +1,84 @@
+package cd4017be.rs_ctr2.part;
+
+
+import net.minecraft.util.EnumFacing;
+import static cd4017be.rs_ctr2.Content.mem_read;
+import static org.apache.commons.lang3.ArrayUtils.EMPTY_INT_ARRAY;
+
+import cd4017be.rs_ctr2.api.grid.port.ISignalReceiver;
+import cd4017be.rs_ctr2.lib.network.Sync;
+import cd4017be.rs_ctr2.lib.util.Orientation;
+import net.minecraft.item.Item;
+/**@author CD4017BE */
+public class MemRead extends SignalGate implements ISignalReceiver {
+
+	int[] mem = EMPTY_INT_ARRAY;
+	@Sync public int addr, bits;
+
+	public MemRead() {
+		super(4);
+		bits = 32;
+	}
+
+	@Override
+	public void set(int pos, Orientation orient) {
+		super.set(pos, orient);
+		setBounds(pos, pos);
+		setPort(0, pos, EnumFacing.WEST, TYPE_ID);
+		setPort(1, pos, EnumFacing.NORTH, 15);
+		setPort(2, pos, EnumFacing.EAST, TYPE_ID);
+		setPort(3, pos, EnumFacing.SOUTH, TYPE_ID);
+	}
+
+	@Override
+	public Item item() {
+		return mem_read;
+	}
+
+	@Override
+	public boolean evaluate() {
+		active = false;
+		if (host == null || bits == 0) return false;
+		int p = addr * bits, i = p >>> 5;
+		return state != (
+			state = i >= mem.length ? 0
+			: mem[i] >>> p & -1 >>> 32 - bits
+		);
+	}
+
+	@Override
+	public ISignalReceiver getHandler(int port) {
+		return port == 3 ? this::updateBits
+			: port == 2 ? this : null;
+	}
+
+	@Override
+	public void setHandler(int port, Object handler) {
+		if (port == 1)
+			mem = handler instanceof int[] ? (int[])handler : EMPTY_INT_ARRAY;
+		else super.setHandler(port, handler);
+	}
+
+	@Override
+	public boolean isMaster(int channel) {
+		return channel < 2;
+	}
+
+	public void updateBits(int value, int rec) {
+		if (bits != (bits = value)) update();
+	}
+
+	@Override
+	public void updateInput(int value, int rec) {
+		if (addr != (addr = value)) update();
+	}
+
+	@Override
+	public Object[] stateInfo() {
+		return new Object[]{
+			"state.rs_ctr2.mem_read",
+			state, mem.length << 5, addr, bits
+		};
+	}
+
+}

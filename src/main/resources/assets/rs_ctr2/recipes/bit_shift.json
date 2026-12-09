@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BM",
+		"B "
+	],
+	"key": {
+		"M": {
+			"item": "rs_ctr2:data_mux"
+		},
+		"B": {
+			"item": "rs_ctr2:and_filter"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:bit_shift",
+		"count": 1
+	}
+}

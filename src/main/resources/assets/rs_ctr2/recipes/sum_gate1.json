@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "sum",
+	"pattern": [
+		"XX ",
+		"NXO"
+	],
+	"key": {
+		"N": {
+			"item": "rs_ctr2:neg_gate"
+		},
+		"O": {
+			"item": "rs_ctr2:or_gate"
+		},
+		"X": {
+			"item": "rs_ctr2:xor_gate"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:sum_gate",
+		"count": 1
+	}
+}

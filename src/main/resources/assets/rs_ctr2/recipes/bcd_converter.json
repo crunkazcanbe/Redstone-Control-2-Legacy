@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CDB"
+	],
+	"key": {
+		"C": {
+			"item": "rs_ctr2:constant"
+		},
+		"D": {
+			"item": "rs_ctr2:division_gate"
+		},
+		"B": {
+			"item": "rs_ctr2:and_filter"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:bcd_converter",
+		"count": 2
+	}
+}

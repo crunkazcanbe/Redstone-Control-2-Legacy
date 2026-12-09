@@ -1,0 +1,28 @@
+{
+	"parent": "block/cube",
+	"loader": "rs_ctr2:rcp",
+	"textures": {
+		"particle": "rs_ctr2:block/placer_s",
+		"front": "rs_ctr2:block/placer_f",
+		"back": "rs_ctr2:block/placer_b",
+		"di": "rs_ctr2:part/data_in",
+		"do": "rs_ctr2:part/data_out",
+		"eu": "rs_ctr2:part/power_u",
+		"iu": "rs_ctr2:part/item_u"
+	},
+	"code": [
+		"Loc Q = [0,0,0, 16,16,16]#; T = [0,0, 16,16]#;",
+		"for(F:['-vuW', '+vuE', 'v+uT', 'v-uB'])",
+		"\tARG.rect(Q, T, F);",
+		"ARG.rect(Q, T, 'uv-N', 'back');",
+		"ARG.rect(Q, T, 'Uv+S', 'front');",
+		"port(x, y, tex) {",
+		"\tARG.rect([x,y,-0.0625, x+4,y+4,0]#, T, 'uv-N', tex);",
+		"}",
+		"port(4, 4, 'di');",
+		"port(8, 4, 'do');",
+		"port(4, 8, 'eu');",
+		"port(8, 8, 'iu');",
+		"port(4, 0, 'di');"
+	]
+}

@@ -1,0 +1,20 @@
+[
+	{
+		"modid": "rs_ctr2",
+		"name": "Redstone Control 2 Legacy",
+		"description": "Unofficial Forge 1.12.2 / Cleanroom port of Redstone Control 2: compact microblock logic circuits and automation machinery. Coexists with the original Redstone Control 1 (rs_ctr).",
+		"version": "${version}",
+		"mcversion": "1.12.2",
+		"url": "https://github.com/CD4017BE/RedstoneControl2",
+		"authorList": [
+			"CD4017BE (Redstone Control 2, CD4017BE_lib)",
+			"Pride port: crunkazcanbe"
+		],
+		"credits": "Redstone Control 2 by CD4017BE (MIT). Microblock system from CD4017BE_lib by CD4017BE (LGPL-3.0). Port made with AI (Claude Opus 5.5), directed by Josie.",
+		"logoFile": "",
+		"updateUrl": "",
+		"parent": "",
+		"screenshots": [],
+		"dependencies": []
+	}
+]

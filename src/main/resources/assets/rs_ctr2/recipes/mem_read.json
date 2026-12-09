@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "memory_io",
+	"pattern": [
+		"ABM"
+	],
+	"key": {
+		"A": {
+			"item": "rs_ctr2:and_gate"
+		},
+		"B": {
+			"item": "rs_ctr2:and_filter"
+		},
+		"M": {
+			"item": "rs_ctr2:data_mux"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:mem_read",
+		"count": 1
+	}
+}

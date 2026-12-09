@@ -1,0 +1,24 @@
+{
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"rs_ctr2:logic_in",
+			"rs_ctr2:logic_out",
+			"rs_ctr2:splitter",
+			"rs_ctr2:corerope1",
+			"rs_ctr2:circuit_tester"
+		]
+	},
+	"criteria": {
+		"has_cable": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "rs_ctr2:data_cable"
+					}
+				]
+			}
+		}
+	}
+}

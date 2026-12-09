@@ -1,0 +1,6 @@
+{
+	"parent": "rs_ctr2:item/cable",
+	"textures": {
+		"particle": "rs_ctr2:part/power_cable"
+	}
+}

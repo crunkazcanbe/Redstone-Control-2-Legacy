@@ -1,0 +1,45 @@
+{
+	"parent": "rs_ctr2:progression/microblocks",
+	"display": {
+		"icon": {
+			"item": "rs_ctr2:switch"
+		},
+		"title": {
+			"translate": "advancements.rs_ctr2.io"
+		},
+		"description": {
+			"translate": "advancements.rs_ctr2.io.desc"
+		},
+		"frame": "task",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"switch": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "rs_ctr2:switch"
+					}
+				]
+			}
+		},
+		"lamp": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "rs_ctr2:led"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"rs_ctr2:label"
+		]
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"parent": "rs_ctr2:part/grid_part",
+	"textures": {
+		"particle": "rs_ctr2:part/switch",
+		"port": "rs_ctr2:part/data_out"
+	},
+	"loader": "rs_ctr2:rcp",
+	"code": "(LOAD:'rs_ctr2:part/switch')().baseN(ARG, 1);"
+}

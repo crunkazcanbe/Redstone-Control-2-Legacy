@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "memory_io",
+	"pattern": [
+		"OBM"
+	],
+	"key": {
+		"O": {
+			"item": "rs_ctr2:or_gate"
+		},
+		"B": {
+			"item": "rs_ctr2:and_filter"
+		},
+		"M": {
+			"item": "rs_ctr2:data_mux"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:mem_write",
+		"count": 1
+	}
+}

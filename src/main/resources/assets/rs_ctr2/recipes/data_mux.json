@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"N ",
+		"AO",
+		"A "
+	],
+	"key": {
+		"O": {
+			"item": "rs_ctr2:or_gate"
+		},
+		"N": {
+			"item": "rs_ctr2:not_gate"
+		},
+		"A": {
+			"item": "rs_ctr2:and_gate"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:data_mux",
+		"count": 2
+	}
+}

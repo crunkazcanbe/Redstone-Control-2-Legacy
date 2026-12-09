@@ -1,0 +1,12 @@
+{
+	"parent": "block/cube",
+	"textures": {
+		"down": "minecraft:blocks/stone_slab_top",
+		"up": "rs_ctr2:block/assembler_t",
+		"north": "rs_ctr2:block/assembler_s",
+		"south": "rs_ctr2:block/assembler_s",
+		"west": "rs_ctr2:block/assembler_s",
+		"east": "rs_ctr2:block/assembler_s",
+		"particle": "rs_ctr2:block/assembler_s"
+	}
+}

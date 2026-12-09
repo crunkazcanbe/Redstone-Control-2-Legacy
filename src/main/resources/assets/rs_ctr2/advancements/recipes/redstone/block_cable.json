@@ -1,0 +1,45 @@
+{
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"rs_ctr2:block_cable",
+			"rs_ctr2:block_io",
+			"rs_ctr2:block_splitter",
+			"rs_ctr2:hardness_sensor",
+			"rs_ctr2:growth_sensor"
+		]
+	},
+	"criteria": {
+		"has_lapis": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "minecraft:dye",
+						"data": 4
+					}
+				]
+			}
+		},
+		"has_obsidian": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "minecraft:obsidian"
+					}
+				]
+			}
+		},
+		"has_enderpearl": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "minecraft:ender_pearl"
+					}
+				]
+			}
+		}
+	}
+}

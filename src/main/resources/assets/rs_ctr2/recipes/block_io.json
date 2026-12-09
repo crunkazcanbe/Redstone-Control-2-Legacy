@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "io",
+	"pattern": [
+		"## ",
+		"--E",
+		"## "
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"-": {
+			"item": "rs_ctr2:block_cable"
+		},
+		"E": {
+			"item": "minecraft:ender_pearl"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:block_io",
+		"count": 4
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"#|#",
+		"RCR",
+		"R|R"
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"|": {
+			"item": "rs_ctr2:power_cable"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		},
+		"C": {
+			"item": "minecraft:coal",
+			"data": 0
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:battery",
+		"count": 2
+	}
+}

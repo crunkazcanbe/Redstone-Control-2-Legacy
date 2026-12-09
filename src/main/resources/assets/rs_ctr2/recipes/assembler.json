@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" S ",
+		"PTC",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "minecraft:stone_slab",
+			"data": 0
+		},
+		"S": {
+			"item": "minecraft:shears"
+		},
+		"P": {
+			"item": "minecraft:piston"
+		},
+		"T": {
+			"item": "minecraft:crafting_table"
+		},
+		"C": {
+			"item": "minecraft:chest"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:assembler"
+	}
+}

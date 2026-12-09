@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"PIP",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"P": {
+			"item": "minecraft:paper"
+		},
+		"I": {
+			"item": "minecraft:dye",
+			"data": 0
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:label",
+		"count": 16
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "negate",
+	"pattern": [
+		"IX"
+	],
+	"key": {
+		"I": {
+			"item": "rs_ctr2:and_filter"
+		},
+		"X": {
+			"item": "rs_ctr2:xor_gate"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:neg_gate",
+		"count": 1
+	}
+}

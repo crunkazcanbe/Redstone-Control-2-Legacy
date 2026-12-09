@@ -1,0 +1,10 @@
+{
+	"parent": "rs_ctr2:part/gate",
+	"textures": {
+		"portR": "rs_ctr2:part/data_out",
+		"portL": "rs_ctr2:part/const_b",
+		"portU": "rs_ctr2:part/const_s",
+		"portD": "rs_ctr2:part/const_s",
+		"main": "rs_ctr2:part/const_s"
+	}
+}

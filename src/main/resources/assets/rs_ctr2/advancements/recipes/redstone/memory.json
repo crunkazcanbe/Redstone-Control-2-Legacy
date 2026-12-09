@@ -1,0 +1,23 @@
+{
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"rs_ctr2:corerope2",
+			"rs_ctr2:memory",
+			"rs_ctr2:mem_write",
+			"rs_ctr2:mem_read"
+		]
+	},
+	"criteria": {
+		"has_corerope": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"item": "rs_ctr2:corerope1"
+					}
+				]
+			}
+		}
+	}
+}

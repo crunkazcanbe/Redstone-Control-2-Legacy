@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"L#-"
+	],
+	"key": {
+		"-": {
+			"item": "rs_ctr2:data_cable"
+		},
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"L": {
+			"item": "minecraft:lever"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:switch",
+		"count": 4
+	}
+}

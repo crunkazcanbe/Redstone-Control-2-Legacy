@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"N-",
+		"-N"
+	],
+	"key": {
+		"-": {
+			"item": "rs_ctr2:data_cable"
+		},
+		"N": {
+			"item": "rs_ctr2:nor_gate"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:sr_latch",
+		"count": 2
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "io",
+	"pattern": [
+		"## ",
+		"-RR",
+		"## "
+	],
+	"key": {
+		"#": {
+			"item": "rs_ctr2:microblock"
+		},
+		"-": {
+			"item": "rs_ctr2:data_cable"
+		},
+		"R": {
+			"item": "minecraft:redstone_torch"
+		}
+	},
+	"result": {
+		"item": "rs_ctr2:logic_out",
+		"count": 4
+	}
+}
